@@ -2,7 +2,7 @@
 
 Summary:	Handy web browsing in a Perl object
 Name:		perl-%{modname}
-Version:	2.19
+Version:	2.22
 Release:	1
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
@@ -37,7 +37,7 @@ the next page can be fetched. Mech also stores a history of the URLs you've
 visited, which can be queried and revisited.
 
 %prep
-%autosetup -p1 -n %{modname}-%{version}
+%autosetup -p1 -n WWW-Mechanize-2.22
 perl Makefile.PL INSTALLDIRS=vendor <<EOF
 EOF
 
