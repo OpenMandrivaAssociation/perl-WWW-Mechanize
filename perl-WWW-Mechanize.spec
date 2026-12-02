@@ -3,10 +3,10 @@
 Summary:	Handy web browsing in a Perl object
 Name:		perl-%{modname}
 Version:	2.22
-Release:	1
+Release:	2
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/WWW-Mechanize
 Source0:	http://www.cpan.org/modules/by-module/WWW/WWW-Mechanize-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	make
